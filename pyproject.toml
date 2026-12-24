@@ -4,18 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "devicefilesystemtool"
-version = "1!0.0.1798138124"
+version = "1!0.0.1798138384"
 description = "create filesystems"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
 dependencies = [
     "click",
-    "asserttool @ git+https://github.com/jakeogh/asserttool@2b030c889bcc78a778380d99ec9a16db0c1d2f97",
+    "asserttool @ git+https://github.com/jakeogh/asserttool@c1ff858e2c8d3de959747650934f48bfbe98777d",
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@3bddf633cb62ada70968ac16aea5a6c484e6459b",
-    "clicktool @ git+https://github.com/jakeogh/clicktool@9a6c4d309734ffa9b4b745524a54412df9560ec4",
+    "clicktool @ git+https://github.com/jakeogh/clicktool@29ffc669e3c2404ac5ad15315ddcb7735c1a8dad",
     "hs @ git+https://github.com/jakeogh/hs@38f44d64cc8d12c41c5e6b470c3313a7a37c6f57",
-    "mounttool @ git+https://github.com/jakeogh/mounttool@f767031e2a2e465f5d45d262dbd5e032143adc3c",
+    "mounttool @ git+https://github.com/jakeogh/mounttool@7a5ab3341e4fcf71e5e235ad899cb6f49681cbec",
     "pathtool @ git+https://github.com/jakeogh/pathtool@b472f1c5a84e7394576116d9cbafe20ca8d207af",
     "warntool @ git+https://github.com/jakeogh/warntool@162c75b14cb14447f5553be06fd3a1bc85b8b6f8",
 ]
