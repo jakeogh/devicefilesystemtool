@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "devicefilesystemtool"
-version = "1!0.0.1798150647"
+version = "1!0.0.1798150766"
 description = "create filesystems"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -13,7 +13,7 @@ dependencies = [
     "click",
     "asserttool @ git+https://github.com/jakeogh/asserttool@1d743e1ec937d78aa668fcfd8f2e8fbf0b7c5dde",
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@8457eb865adf1a487c345f91b218503394eeae08",
-    "clicktool @ git+https://github.com/jakeogh/clicktool@654c8b182bb8abe07e62c80531b562d5a742fdaf",
+    "clicktool @ git+https://github.com/jakeogh/clicktool@175e3d4e9621c10d2077ca3ee61fc495edcddcbb",
     "hs @ git+https://github.com/jakeogh/hs@38f44d64cc8d12c41c5e6b470c3313a7a37c6f57",
     "mounttool @ git+https://github.com/jakeogh/mounttool@4f5324c91e2e74a907a76f5d2f1a8f4c1315755a",
     "pathtool @ git+https://github.com/jakeogh/pathtool@1c560f31a11702dea8abc90ffd00bb70bcd532c1",
